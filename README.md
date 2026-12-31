@@ -2,7 +2,9 @@
 
 <img src="assets/header.svg" width="100%" alt="Harness OS by Webverse Arena. Agents do the work. You keep the decisions. Wild threads of light run into the Webverse Arena mark and leave as one calm line.">
 
-**A workspace where AI coding agents do the work and you keep the decisions.**
+<h1>Harness OS: a workspace for AI coding agents</h1>
+
+Bring Claude Code, Codex, Antigravity or a local model. Keep one project record.<br>Approve every action before it is sent, published or paid.
 
 [Why](#why-harness-os) · [How it works](#how-it-works) · [Status](#status) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md) · [License](#license-and-name)
 
@@ -27,17 +29,7 @@ Harness OS keeps that knowledge in one project record and treats every agent as 
 
 ## How it works
 
-```mermaid
-flowchart LR
-  you([You]) -->|goal and limits| record[(Project record)]
-  record -->|one job, listed files only| agent[Agent in a sandbox]
-  agent -->|result, not yet trusted| checks{Checks}
-  checks -->|proof| record
-  agent -->|asks for an outside action| gate{Your approval}
-  gate -->|this version only| broker[Broker]
-  broker --> world([Email, Git host, website])
-  broker -->|receipt| record
-```
+<img src="assets/how-it-works.svg" width="100%" alt="How Harness OS works: you give a goal to the project record, an agent in a sandbox gets one job, checks return proof to the record. When the agent asks to act, the action waits for your approval, then the broker does it once and the receipt returns to the record.">
 
 1. **You set the goal, the scope and the spending limit.**
 2. **An agent gets one job** in its own copy of the files. The plan covers Claude Code, Codex, Antigravity and local models. You sign in to each one yourself, in its own program.
