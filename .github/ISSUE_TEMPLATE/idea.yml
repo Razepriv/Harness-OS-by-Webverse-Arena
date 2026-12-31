@@ -1,0 +1,10 @@
+name: Idea or question
+description: Suggest something, or tell us where the design is wrong
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: "What are you trying to do?", description: "A real situation helps most." }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: "What would help?", description: "Leave this empty if you only have the problem." }
