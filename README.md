@@ -11,7 +11,7 @@ Bring Claude Code, Codex, Antigravity or a local model. Keep one project record.
 </div>
 
 > [!IMPORTANT]
-> Harness OS is being designed. There is nothing to install yet, and the code is not in this repository yet. This page says what it is meant to do, and [Status](#status) says what exists today.
+> Harness OS is being designed. There is nothing to install yet, and the code is not in this repository yet. This page says what it is meant to do, and [Status](#status) says what exists today. See it with pictures on the [Harness OS page](https://razepriv.github.io/Harness-OS-by-Webverse-Arena/).
 
 ## Why Harness OS
 
@@ -54,7 +54,7 @@ As of 31 December 2026:
 | Payment and refund ledger | First slice built. Its 20 automated tests pass with a simulated payment provider. It has no database yet and has never handled real money |
 | Isolated container for third-party agents | Built. It could not reach the internet in our checks. No agent has worked in it yet |
 | Architecture | First draft |
-| User interface | Not started |
+| User interface | 2 January 2027: a working prototype in the browser, on sample data, in testing. No agent is connected to it yet, and it is not in this repository |
 | Something you can install | Not yet |
 
 None of this work is published yet. For now this repository holds only these pages.
@@ -84,6 +84,6 @@ Found a security problem? Please do not open a public issue. See [SECURITY.md](S
 ## License and name
 
 - **These pages, and the code once it is here:** [PolyForm Shield 1.0.0](LICENSE.md). Free to use, also at work, free to change and free to pass on. Keep the license and its `Required Notice:` line with every copy. You may not use it to provide a product that competes with ours, not even a free one.
-- **Name and logo:** not part of that license. See [TRADEMARKS.md](TRADEMARKS.md).
+- **Name, logo and the pictures in `docs/assets`:** not part of that license. See [TRADEMARKS.md](TRADEMARKS.md).
 
 Harness OS is made by Webverse Arena. It is not affiliated with Harness Inc., Anthropic, OpenAI or Google. Product names belong to their owners.

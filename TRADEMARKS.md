@@ -2,6 +2,8 @@
 
 The [license](LICENSE.md) covers the pages and the code. It gives no right to the names "Harness OS" and "Webverse Arena" or to their logos, including the Webverse Arena mark in the header image.
 
+The pictures in `docs/assets`, with the characters, the stars, the room and the screens, are not part of the license. All rights to them are reserved.
+
 ## You may, without asking
 
 - Say that you use Harness OS, write about it, teach it or link to it.

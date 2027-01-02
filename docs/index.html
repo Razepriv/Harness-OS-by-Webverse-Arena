@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harness OS: agents do the work, you keep the decisions</title>
+<meta name="description" content="Harness OS is one workspace for founders who build with AI agents. You talk to one lead agent. Nothing is published, paid or sent before you say yes. Working prototype, in testing.">
+<meta name="theme-color" content="#ECECEE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Harness OS">
+<meta property="og:description" content="Agents do the work. You keep the decisions. Working prototype, in testing.">
+<meta property="og:url" content="https://razepriv.github.io/Harness-OS-by-Webverse-Arena/">
+<meta property="og:image" content="https://razepriv.github.io/Harness-OS-by-Webverse-Arena/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://razepriv.github.io/Harness-OS-by-Webverse-Arena/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300&amp;family=Urbanist:wght@300;400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="#main" aria-label="Harness OS, top of the page">
+    <svg viewBox="0 0 566 370" width="44" height="29" aria-hidden="true"><path fill="currentColor" d="M4 4 79 4 80 122 84 133 95 151 103 159 112 163 126 162 138 153 256 4 320 4 320 96 288 96 274 101 137 272 83 272 4 146ZM401 4 495 5 339 202 371 254 378 260 384 262 396 261 403 257 408 251 561 5 561 145 426 364 352 365 290 265 210 365 115 365Z"/></svg>
+    <span>Harness OS</span>
+  </a>
+  <nav aria-label="Page">
+    <a href="#plan">How it works</a>
+    <a href="#screens">Screens</a>
+    <a href="#today">What works today</a>
+  </nav>
+  <a class="btn btn-black" href="https://github.com/Razepriv/Harness-OS-by-Webverse-Arena">GitHub</a>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <h1><span>Agents do the work.</span> <span>You keep the decisions.</span></h1>
+    <div class="hero-side">
+      <p class="lead">One workspace to take a product from idea to first sale. You say what you want to one lead agent. She splits the work. Nothing is published, paid or sent before you say yes.</p>
+      <p class="state"><i aria-hidden="true"></i>Working prototype, in testing</p>
+    </div>
+  </section>
+
+  <section class="stage" aria-labelledby="ask">
+    <div class="stage-art">
+      <p class="stage-line">One tap. Five stars.</p>
+    </div>
+    <div class="stage-ask" id="stage-ask">
+      <div class="who"><img src="assets/ira.webp" width="52" height="52" alt=""><p><b>Ira asks you</b><small>Designer. Try it, this is sample data</small></p></div>
+      <div class="ask-body" aria-live="polite">
+        <h2 id="ask">Accept the launch post?</h2>
+        <p id="ask-text">Accepting puts it in the library. It does not publish it. Publishing needs its own decision.</p>
+      </div>
+      <dl>
+        <div><dt>Revision</dt><dd id="rev">6</dd></div>
+        <div><dt>Channel</dt><dd>Instagram</dd></div>
+        <div><dt>Cost</dt><dd>None</dd></div>
+      </dl>
+      <div class="acts">
+        <button class="btn btn-red" type="button" id="yes">Accept revision 6</button>
+        <button class="btn btn-dim" type="button" id="no">Ask for changes</button>
+        <button class="btn btn-dim" type="button" id="again" hidden>Undo</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2>Right now, the project lives in your head.</h2>
+    <div class="why-text">
+      <p>Change to another AI agent and you explain everything again: what was agreed, what was tried, what was never checked.</p>
+      <p>Ask for a new page and you get the one everybody else got.</p>
+      <p class="answer">Harness OS is built to keep one record of the project that every agent reads from. When one stops, the next can carry on.</p>
+    </div>
+  </section>
+
+  <section class="plan" id="plan" aria-labelledby="plan-h">
+    <div class="plan-head">
+      <div>
+        <h2 id="plan-h">You talk to Mira.<br>Mira runs the team.</h2>
+        <p class="lead">Give her a goal. She shows you the plan first: who does what, and what waits for what.</p>
+      </div>
+      <div class="plan-go">
+        <p class="goal">“Launch Knoqra on Instagram next week”</p>
+        <p class="plan-state" id="plan-state" role="status">7 jobs. Nothing starts before you say so.</p>
+        <button class="btn btn-black" type="button" id="start">Start this plan</button>
+      </div>
+    </div>
+    <div class="graph">
+      <svg viewBox="0 0 1000 450" preserveAspectRatio="none" aria-hidden="true">
+        <path data-to="story" d="M60 90H300"/>
+        <path data-to="caption" d="M60 90C180 90 170 265 300 265"/>
+        <path data-to="check" d="M300 90H530"/>
+        <path data-to="check" d="M300 265C430 265 400 90 530 90"/>
+        <path data-to="accept" d="M530 90H740"/>
+        <path data-to="publish" d="M740 90H930"/>
+        <path data-to="publish" d="M60 400H740C850 400 820 90 900 90H930"/>
+      </svg>
+      <ol>
+        <li data-job="facts" style="--x:6%;--y:90px"><img src="assets/veda.webp" alt="" width="64" height="64"><p><b>Check the facts</b><small>Veda</small></p></li>
+        <li data-job="time" style="--x:6%;--y:400px"><img src="assets/suri.webp" alt="" width="64" height="64"><p><b>Find a free time</b><small>Suri</small></p></li>
+        <li data-job="story" style="--x:30%;--y:90px"><img src="assets/ira.webp" alt="" width="64" height="64"><p><b>Set the post as a story</b><small>Ira</small></p></li>
+        <li data-job="caption" style="--x:30%;--y:265px"><img src="assets/suri.webp" alt="" width="64" height="64"><p><b>Remove the claim with no source</b><small>Suri</small></p></li>
+        <li data-job="check" style="--x:53%;--y:90px"><img src="assets/rin.webp" alt="" width="64" height="64"><p><b>Check it with fresh eyes</b><small>Rin</small></p></li>
+        <li data-job="accept" style="--x:74%;--y:90px"><img src="assets/mira.webp" alt="" width="64" height="64"><p><b>Bring you the post</b><small>Mira</small></p></li>
+        <li data-job="publish" style="--x:93%;--y:90px"><img src="assets/mira.webp" alt="" width="64" height="64"><p><b>Ask to publish</b><small>Mira</small></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="guild" aria-labelledby="guild-h">
+    <div class="guild-head">
+      <h2 id="guild-h">Walk in and see who is working on what.</h2>
+      <p class="lead">The Guild is a live 3D room. Each agent has a name, a place and a job. The red one needs you.</p>
+    </div>
+    <img src="assets/guild.webp" width="1890" height="1300" loading="lazy" alt="The Guild: a dark 3D office at night. Seven agents stand or sit at their places, each with a label. Ira, the designer, stands on the round stage with a red label that says: Needs your decision.">
+  </section>
+
+  <section class="rooms" id="screens" aria-labelledby="rooms-h">
+    <div class="rooms-head">
+      <h2 id="rooms-h">Every result has its own room.</h2>
+      <div class="tabs" role="tablist" aria-label="Screens of the prototype">
+        <button role="tab" type="button" id="t-build" aria-controls="shot" aria-selected="true" data-shot="build">Build</button>
+        <button role="tab" type="button" id="t-studio" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="studio">Studio</button>
+        <button role="tab" type="button" id="t-promote" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="promote">Promote</button>
+        <button role="tab" type="button" id="t-home" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="home">Home</button>
+      </div>
+    </div>
+    <div id="shot" role="tabpanel" aria-labelledby="t-build">
+      <p class="lead" id="shot-text">Read the code in plain words, edit it, and see the real page change beside it.</p>
+      <a id="shot-link" href="assets/screen-build.webp" aria-label="Open this picture in full size"><img id="shot-img" src="assets/screen-build.webp" width="2200" height="1375" loading="lazy" alt="The Build screen: files on the left, code with notes in plain words in the middle, and a phone preview on the right."></a>
+      <p class="note">Pictures of the prototype, with sample data.</p>
+    </div>
+  </section>
+
+  <section class="today" id="today" aria-labelledby="today-h">
+    <div>
+      <h2 id="today-h">What works today</h2>
+      <p class="lead">Checked on 2 January 2027. We write what was tested, and nothing more.</p>
+    </div>
+    <dl>
+      <div><dt>The screens</dt><dd><b>In testing.</b> They run in a browser on sample data.</dd></div>
+      <div><dt>The payment record</dt><dd><b>First part built.</b> Its 20 automated tests pass with a simulated payment provider. It has never handled real money.</dd></div>
+      <div><dt>Real AI agents</dt><dd><b>Not connected yet.</b> The plans on this page are prepared examples.</dd></div>
+      <div><dt>A version you can install</dt><dd><b>Not yet.</b> The first version is for Webverse Arena’s own projects.</dd></div>
+    </dl>
+  </section>
+
+  <section class="end">
+    <h2>Follow it while it is being built.</h2>
+    <a class="btn btn-red" href="https://github.com/Razepriv/Harness-OS-by-Webverse-Arena">Open it on GitHub</a>
+  </section>
+</main>
+
+<footer>
+  <p>Made by <a href="https://www.webversearena.com">Webverse Arena</a>.</p>
+  <p>Source-available under PolyForm Shield 1.0.0. Not affiliated with Harness Inc., Anthropic, OpenAI or Google. Product names belong to their owners.</p>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
